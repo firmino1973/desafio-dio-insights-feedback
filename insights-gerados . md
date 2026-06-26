@@ -1,0 +1,19 @@
+# Insights Gerados
+
+## Resumo Executivo
+
+Foi identificado alto volume de reclamações relacionadas ao Pix e estabilidade do aplicativo. Os principais pontos de atrito estão ligados à lentidão, falhas técnicas e dificuldade de suporte.
+
+## Tabela de Insights
+
+| Tema                  | Sentimento | Evidência                     | Ação Sugerida           |
+| --------------------- | ---------- | ----------------------------- | ----------------------- |
+| Lentidão no Pix       | Negativo   | "Transferência demorou muito" | Melhorar infraestrutura |
+| Falha no App          | Negativo   | "Aplicativo travando"         | Correção de bugs        |
+| Atendimento eficiente | Positivo   | "Atendimento rápido"          | Reforçar boas práticas  |
+
+## Prioridades
+
+1. Melhorar estabilidade do app.
+2. Otimizar processamento de Pix.
+3. Reduzir tempo de resposta em empréstimos.
